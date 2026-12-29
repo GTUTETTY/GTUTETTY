@@ -6,3 +6,6 @@ Software engineer focused on TypeScript, Python, developer tooling, and reliable
 
 ### Stack
 TypeScript, Python, Node.js, Swift, PostgreSQL
+
+### Contact
+timucinilmaz@gmail.com
